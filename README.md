@@ -4,7 +4,7 @@
 
 **Nand2Tetris Lab 1 — foundational digital logic, combinational circuits, arithmetic chips, and HDL verification.**
 
-<img src="https://img.shields.io/badge/ARADHANA%20%7C%20PROJECT-98334A?style=for-the-badge" alt="Aradhana project" />
+<img src="https://img.shields.io/badge/DIGITAL%20LOGIC-0D9488?style=for-the-badge" alt="nand2tetris-lab1-digital-logic-sec-D-2501010358 theme" />
 
 [Repository](https://github.com/aradhana-bit/nand2tetris-lab1-digital-logic-sec-D-2501010358) · [GitHub Profile](https://github.com/aradhana-bit)
 
