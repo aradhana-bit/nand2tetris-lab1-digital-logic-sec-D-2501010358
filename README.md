@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="README-BANNER.svg" alt="nand2tetris-lab1-digital-logic-sec-D-2501010358 — Building ideas into reality" width="100%" />
+
+</div>
+
+<div align="center">
+
 # Digital Logic & ALU Design
 
 **Nand2Tetris Lab 1 — foundational digital logic, combinational circuits, arithmetic chips, and HDL verification.**
